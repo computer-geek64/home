@@ -19,7 +19,6 @@
 
 # Powerline Go
 !/.config/powerline-go/
-!/.config/powerline-go/*
 
 # Tmux
 !/.tmux.conf
@@ -29,9 +28,7 @@
 
 # Neovim
 !/.config/nvim/
-!/.config/nvim/*
 /.config/nvim/pack/
 
 # Fzf
 !/.config/fzf/
-!/.config/fzf/*
