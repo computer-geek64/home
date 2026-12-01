@@ -22,6 +22,7 @@
 
 # Tmux
 !/.tmux.conf
+!/.config/tmux/
 
 # Vim
 !/.vimrc
