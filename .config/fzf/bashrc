@@ -5,3 +5,13 @@ export FZF_CTRL_T_OPTS='--info-command="file -b {}" --preview="head -n 15 {}" --
 
 source ~/.config/fzf/completion.bash
 source ~/.config/fzf/key-bindings.bash
+
+if command -v fd > /dev/null 2>&1; then
+  _fzf_compgen_path() {
+    fd --hidden --follow --exclude .git . "$1" | sed 's|^\./||'
+  }
+
+  _fzf_compgen_dir() {
+    fd --type d --follow . "$1" | sed 's|^\./||'
+  }
+fi
